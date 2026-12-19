@@ -24,3 +24,7 @@ SQLite 使用 [Node.js 内置接口](https://nodejs.org/api/sqlite.html)，无�
 这个版本使用程序规则核算，没有调用大模型。试用「下载 Excel 模板」会生成虚构样例。原先的离线网页保存在 [offline](offline/)，数据库版为主入口。仓库收录的数据库版程序与正式包里的运行程序逐文件核对。
 
 [公网作品](https://saig.lantian.online/27/)
+
+## 比赛版本
+
+正式包数据库版的应用源码入口。 [对应 Git 提交](https://github.com/clinsons-cloud/saig-27-quote-audit/commit/b8b931da6485c0cd5b50d10054ebb123dabe5267)
