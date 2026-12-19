@@ -24,3 +24,8 @@ data/
 uploads/
 output/
 private/
+
+# Only synthetic demonstration database is distributable.
+!data/
+data/*
+!data/demo.sqlite

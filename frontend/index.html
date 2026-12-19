@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>蜂鸟 · 物料报价核算</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body>
+<header class="mast"><div class="wrap flex">
+  <div class="brand"><svg class="bird" viewBox="0 0 42 42" aria-hidden="true"><path fill="#17574f" d="M1 5l26 13L12 21zm11 18 15-4-6 13-12 6z"/><path fill="#419783" d="M15 3l11 4 2 10z"/><path fill="#e19436" d="M28 18l3-8 10-4-7 7-3 7-8 9z"/></svg>蜂鸟<span>报价核算</span></div>
+  <div class="status" id="offline"></div>
+  <div id="tools" class="actions"></div><button id="theme-toggle" type="button" aria-label="切换主题" aria-pressed="false">🌙 夜间</button>
+</div></header>
+<main class="wrap" id="workspace">
+  <div class="heading flex">
+    <div><div class="kicker" id="kicker"></div><div class="proj"><h1 id="project"></h1><button data-act="rename" class="bare" id="pen" aria-label="修改项目名称"></button></div></div>
+    <div class="actions" id="projectTools"></div>
+  </div>
+  <div class="summary">
+    <div class="cover">
+      <svg class="scene" viewBox="0 0 360 148" aria-hidden="true" preserveAspectRatio="xMaxYMax meet">
+        <g fill="none" stroke="#8ad4b6" stroke-width="1">
+          <circle cx="278" cy="45" r="25" fill="#e5b467" stroke="none"/>
+          <path d="M115 43h50l9-6h7l5 6h24m-4 8h34m54 3h57m-92 8h53m-159 7h38m-43-15q8-6 14 1 3-8 12-5m135-29q4-4 8 0 3-6 11-4"/>
+          <path d="M30 120h335M0 126h302m-244 6h189m-152 5h96m104-5h65m-130 5h76m-89 6h133"/>
+          <path d="M69 118V94h296M70 102h300M76 94l11 8 12-8 11 8 12-8 11 8 12-8 11 8 12-8 11 8 12-8 11 8 12-8 11 8 12-8 11 8 12-8 11 8 12-8 11 8 12-8 11 8 12-8 11 8 12-8 11 8"/>
+          <path d="M95 103v16h11v-16m56 0v16h11v-16m56 0v16h11v-16m56 0v16h11v-16M213 94V41h14v53m-14-40h14m-14-6h14m-14-15v7m14-7v7m-14 2q-42 42-125 50m139-50q36 40 138 49m-202-17v20m15-27v27m15-36v36m56-34v34m14-26v26m15-19v19"/>
+          <g fill="#15534c">
+            <path d="M244 120V82l34-24 34 24v38zm-7-38h82l-23-24h-36zm15 0v38m51-38v38m-43-62-8 24m20-24-3 24m16-24 3 24m8-24 7 24m-51 24h51m-51 5h51"/>
+            <path d="M304 120V94l20-22h21l19 22v26zm-5-26h67m-38-22-10 22m20-22 7 22m-41 16h58"/>
+          </g>
+        </g>
+      </svg>
+      <div class="coverText" id="headline" aria-live="polite"></div>
+    </div>
+    <div id="math" class="math"></div>
+  </div>
+  <div class="columns">
+    <section class="panel gridPanel">
+      <div id="subnav" class="flex"></div>
+      <div id="banner"></div>
+      <div id="tablearea"></div>
+      <div id="tablefoot"></div>
+    </section>
+    <aside id="audit" class="panel"></aside>
+  </div>
+  <footer class="flex"><span id="safety"></span><button data-act="help" class="link">查看核算规则与操作说明</button></footer>
+</main>
+<div id="quick"></div>
+<div id="printable"></div>
+<dialog id="modal" aria-labelledby="dtitle"></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>请在启用 JavaScript 的浏览器打开</noscript>
+<script src="quote-engine.js"></script>
+<script src="app.js"></script>
+<script src="database-ui.js"></script>
+<script src="theme.js"></script></body></html>
